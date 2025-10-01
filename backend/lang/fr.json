@@ -1,0 +1,176 @@
+{
+  "auth": {
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "register": "S'inscrire",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "password_confirmation": "Confirmer le mot de passe",
+    "remember_me": "Se souvenir de moi",
+    "forgot_password": "Mot de passe oublié ?",
+    "reset_password": "Réinitialiser le mot de passe",
+    "login_success": "Connexion réussie",
+    "logout_success": "Déconnexion réussie",
+    "invalid_credentials": "Identifiants invalides"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue, {{name}}",
+    "stats": {
+      "total_sales": "Ventes totales",
+      "total_orders": "Commandes totales",
+      "total_products": "Produits totaux",
+      "low_stock": "Stock faible"
+    }
+  },
+  "products": {
+    "title": "Produits",
+    "list": "Liste des produits",
+    "create": "Créer un produit",
+    "edit": "Modifier le produit",
+    "delete": "Supprimer le produit",
+    "view": "Voir le produit",
+    "name": "Nom",
+    "sku": "SKU",
+    "price": "Prix",
+    "stock": "Stock",
+    "category": "Catégorie",
+    "brand": "Marque",
+    "description": "Description",
+    "status": "Statut",
+    "active": "Actif",
+    "draft": "Brouillon",
+    "archived": "Archivé",
+    "out_of_stock": "En rupture",
+    "in_stock": "En stock",
+    "low_stock": "Stock faible",
+    "manage_stock": "Gérer le stock",
+    "add_images": "Ajouter des images"
+  },
+  "orders": {
+    "title": "Commandes",
+    "list": "Liste des commandes",
+    "create": "Créer une commande",
+    "edit": "Modifier la commande",
+    "view": "Voir la commande",
+    "order_number": "N° de commande",
+    "customer": "Client",
+    "total": "Total",
+    "status": {
+      "draft": "Brouillon",
+      "pending": "En attente",
+      "confirmed": "Confirmée",
+      "processing": "En traitement",
+      "prepared": "Préparée",
+      "shipped": "Expédiée",
+      "delivered": "Livrée",
+      "completed": "Complétée",
+      "cancelled": "Annulée",
+      "refunded": "Remboursée",
+      "failed": "Échouée"
+    },
+    "payment_status": {
+      "pending": "En attente",
+      "paid": "Payée",
+      "partially_paid": "Partiellement payée",
+      "failed": "Échouée",
+      "refunded": "Remboursée"
+    }
+  },
+  "stock": {
+    "title": "Stock",
+    "movements": "Mouvements de stock",
+    "warehouses": "Entrepôts",
+    "locations": "Emplacements",
+    "available": "Disponible",
+    "reserved": "Réservé",
+    "damaged": "Endommagé",
+    "in_transit": "En transit",
+    "low_stock_alert": "Alerte stock faible",
+    "adjust": "Ajuster le stock",
+    "transfer": "Transférer"
+  },
+  "finances": {
+    "title": "Finances",
+    "transactions": "Transactions",
+    "income": "Revenus",
+    "expenses": "Dépenses",
+    "balance": "Solde",
+    "invoices": "Factures",
+    "payments": "Paiements"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "general": "Général",
+    "profile": "Profil",
+    "company": "Entreprise",
+    "billing": "Facturation",
+    "shipping": "Expédition",
+    "payment_methods": "Modes de paiement",
+    "notifications": "Notifications",
+    "security": "Sécurité",
+    "api": "API",
+    "webhooks": "Webhooks"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Votre plateforme SaaS de gestion de stock moderne",
+      "subtitle": "Gérez vos stocks et vos commandes en toute simplicité",
+      "cta_primary": "Démarrer gratuitement",
+      "cta_secondary": "En savoir plus"
+    },
+    "features": {
+      "title": "Fonctionnalités puissantes",
+      "multitenancy": {
+        "title": "Multi-tenant",
+        "description": "Chaque fournisseur dispose de son propre espace isolé"
+      },
+      "inventory": {
+        "title": "Gestion de stock avancée",
+        "description": "Suivez vos stocks en temps réel avec alertes automatiques"
+      },
+      "orders": {
+        "title": "Commandes B2B",
+        "description": "Gérez vos commandes de A à Z avec workflow complet"
+      },
+      "analytics": {
+        "title": "Analytics & Rapports",
+        "description": "Visualisez vos données avec des tableaux de bord intuitifs"
+      }
+    }
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "create": "Créer",
+    "update": "Mettre à jour",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "import": "Importer",
+    "actions": "Actions",
+    "yes": "Oui",
+    "no": "Non",
+    "loading": "Chargement...",
+    "success": "Succès",
+    "error": "Erreur",
+    "warning": "Attention",
+    "info": "Information",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Soumettre"
+  },
+  "validation": {
+    "required": "Ce champ est requis",
+    "email": "Adresse e-mail invalide",
+    "min": "Minimum {{min}} caractères",
+    "max": "Maximum {{max}} caractères",
+    "numeric": "Doit être un nombre",
+    "unique": "Cette valeur existe déjà"
+  }
+}

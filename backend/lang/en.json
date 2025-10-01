@@ -1,0 +1,176 @@
+{
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "email": "Email Address",
+    "password": "Password",
+    "password_confirmation": "Confirm Password",
+    "remember_me": "Remember Me",
+    "forgot_password": "Forgot Password?",
+    "reset_password": "Reset Password",
+    "login_success": "Login successful",
+    "logout_success": "Logout successful",
+    "invalid_credentials": "Invalid credentials"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "stats": {
+      "total_sales": "Total Sales",
+      "total_orders": "Total Orders",
+      "total_products": "Total Products",
+      "low_stock": "Low Stock"
+    }
+  },
+  "products": {
+    "title": "Products",
+    "list": "Product List",
+    "create": "Create Product",
+    "edit": "Edit Product",
+    "delete": "Delete Product",
+    "view": "View Product",
+    "name": "Name",
+    "sku": "SKU",
+    "price": "Price",
+    "stock": "Stock",
+    "category": "Category",
+    "brand": "Brand",
+    "description": "Description",
+    "status": "Status",
+    "active": "Active",
+    "draft": "Draft",
+    "archived": "Archived",
+    "out_of_stock": "Out of Stock",
+    "in_stock": "In Stock",
+    "low_stock": "Low Stock",
+    "manage_stock": "Manage Stock",
+    "add_images": "Add Images"
+  },
+  "orders": {
+    "title": "Orders",
+    "list": "Order List",
+    "create": "Create Order",
+    "edit": "Edit Order",
+    "view": "View Order",
+    "order_number": "Order Number",
+    "customer": "Customer",
+    "total": "Total",
+    "status": {
+      "draft": "Draft",
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "processing": "Processing",
+      "prepared": "Prepared",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded",
+      "failed": "Failed"
+    },
+    "payment_status": {
+      "pending": "Pending",
+      "paid": "Paid",
+      "partially_paid": "Partially Paid",
+      "failed": "Failed",
+      "refunded": "Refunded"
+    }
+  },
+  "stock": {
+    "title": "Stock",
+    "movements": "Stock Movements",
+    "warehouses": "Warehouses",
+    "locations": "Locations",
+    "available": "Available",
+    "reserved": "Reserved",
+    "damaged": "Damaged",
+    "in_transit": "In Transit",
+    "low_stock_alert": "Low Stock Alert",
+    "adjust": "Adjust Stock",
+    "transfer": "Transfer"
+  },
+  "finances": {
+    "title": "Finances",
+    "transactions": "Transactions",
+    "income": "Income",
+    "expenses": "Expenses",
+    "balance": "Balance",
+    "invoices": "Invoices",
+    "payments": "Payments"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "profile": "Profile",
+    "company": "Company",
+    "billing": "Billing",
+    "shipping": "Shipping",
+    "payment_methods": "Payment Methods",
+    "notifications": "Notifications",
+    "security": "Security",
+    "api": "API",
+    "webhooks": "Webhooks"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Your Modern SaaS Stock Management Platform",
+      "subtitle": "Manage your inventory and orders with ease",
+      "cta_primary": "Start Free",
+      "cta_secondary": "Learn More"
+    },
+    "features": {
+      "title": "Powerful Features",
+      "multitenancy": {
+        "title": "Multi-tenant",
+        "description": "Each supplier has their own isolated space"
+      },
+      "inventory": {
+        "title": "Advanced Stock Management",
+        "description": "Track your inventory in real-time with automatic alerts"
+      },
+      "orders": {
+        "title": "B2B Orders",
+        "description": "Manage your orders from A to Z with complete workflow"
+      },
+      "analytics": {
+        "title": "Analytics & Reports",
+        "description": "Visualize your data with intuitive dashboards"
+      }
+    }
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "create": "Create",
+    "update": "Update",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "actions": "Actions",
+    "yes": "Yes",
+    "no": "No",
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information",
+    "confirm": "Confirm",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Invalid email address",
+    "min": "Minimum {{min}} characters",
+    "max": "Maximum {{max}} characters",
+    "numeric": "Must be a number",
+    "unique": "This value already exists"
+  }
+}
